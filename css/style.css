@@ -307,3 +307,12 @@
   .site-header .header-actions{display:flex !important}
   .hero{margin-top:78px !important;padding-top:40px !important}
 }
+
+/* Ajuste de largura do cabeçalho no celular (para caber login e carrinho) */
+@media (max-width:760px){
+  .header-container{gap:8px;padding:8px 14px}
+  .brand-mark{margin-left:0;width:44px}
+  .brand-name{flex:1 1 auto;min-width:0;margin:0;padding:0 6px;font-size:1.2rem;letter-spacing:.02em;white-space:nowrap;position:static;transform:none}
+  .header-right{flex:0 0 auto;margin-left:0;gap:0}
+  .header-actions{gap:14px}
+}
