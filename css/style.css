@@ -285,7 +285,6 @@
   .eyebrow{font-size:.55rem;letter-spacing:.14em}
 }
 
-/* Espaço para o cabeçalho fixo no celular (correção) */
 @media (max-width:760px){
-  .hero{padding:110px 18px 40px !important}
+  .hero{margin-top:78px !important;padding-top:40px !important}
 }
