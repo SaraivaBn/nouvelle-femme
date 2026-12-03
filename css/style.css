@@ -317,11 +317,3 @@
   .header-actions{gap:14px}
 }
 
-/* Cabeçalho mobile: nome centralizado, ícones fixos à direita */
-@media (max-width:760px){
-  .header-container{display:flex !important;align-items:center;justify-content:space-between;position:relative;gap:0;padding:8px 14px;min-height:78px}
-  .brand-name{position:absolute !important;left:50%;top:50%;transform:translate(-50%,-50%);margin:0;padding:0;width:auto;white-space:nowrap;font-size:1.2rem}
-  .header-right{display:flex !important;flex:0 0 auto;position:relative;z-index:2;margin:0;gap:0}
-  .header-actions{display:flex !important;gap:14px;visibility:visible !important;opacity:1}
-  .header-action{display:flex !important}
-}
