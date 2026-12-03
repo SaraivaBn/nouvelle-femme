@@ -288,3 +288,22 @@
 @media (max-width:760px){
   .hero{margin-top:78px !important;padding-top:40px !important}
 }
+
+/* Cabeçalho sólido no celular */
+@media (max-width:760px){
+  .site-header{background:#f6f0e9 !important;box-shadow:0 2px 12px rgba(51,41,32,.08)}
+  .site-header .brand-name,
+  .site-header .brand-name:hover{color:#6e503d !important}
+  .site-header .header-action,
+  .site-header .header-action .person-icon,
+  .site-header .header-action .bag-icon,
+  .site-header .person-icon,
+  .site-header .bag-icon{color:#6e503d !important}
+  .site-header .person-icon::before,
+  .site-header .person-icon::after,
+  .site-header .bag-icon,
+  .site-header .bag-icon::before{border-color:#6e503d !important}
+  .site-header .brand-mark img{filter:none !important}
+  .site-header .header-actions{display:flex !important}
+  .hero{margin-top:78px !important;padding-top:40px !important}
+}
