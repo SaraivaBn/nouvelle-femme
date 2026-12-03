@@ -284,3 +284,8 @@
   .hero-text{font-size:.8rem;max-width:100%}
   .eyebrow{font-size:.55rem;letter-spacing:.14em}
 }
+
+/* Espaço para o cabeçalho fixo no celular (correção) */
+@media (max-width:760px){
+  .hero{padding:110px 18px 40px !important}
+}
