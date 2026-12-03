@@ -272,3 +272,15 @@
   .product-name{font-size:.68rem;letter-spacing:.1em}
   .product-button{padding:11px 10px;font-size:.6rem;letter-spacing:.1em;width:100%}
 }
+
+/* Ajustes de celular */
+@media (max-width:760px){
+  .header-action span:not(.action-icon):not(.cart-count):not(.person-icon):not(.bag-icon){display:none}
+  .person-icon,.bag-icon{display:inline-block}
+  .header-actions{display:flex;gap:12px;margin-left:auto}
+  .hero{align-items:flex-start;min-height:560px;padding:90px 18px 40px}
+  .hero-content{max-width:58%}
+  h1{font-size:2.3rem;line-height:.95}
+  .hero-text{font-size:.8rem;max-width:100%}
+  .eyebrow{font-size:.55rem;letter-spacing:.14em}
+}
