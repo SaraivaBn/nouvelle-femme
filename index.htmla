@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Nouvèlle Femme — moda inclusiva para mulheres que recomeçam.">
+  <title>Nouvèlle Femme | Moda inclusiva</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+  <div class="header-container">
+    <button class="menu-button" type="button" aria-label="Abrir menu">☰</button>
+    <a class="brand-mark" href="index.html" aria-label="Nouvèlle Femme - início">
+      <img src="assets/LOGO.png" alt="Monograma Nouvèlle Femme">
+    </a>
+    <a class="brand-name" href="index.html" aria-label="Nouvèlle Femme - início">Nouvèlle Femme</a>
+    <div class="header-right">
+      <nav class="main-navigation" aria-label="Navegação principal">
+        <a href="#colecao">Coleção</a><a href="#sobrenos">sobre nós</a><a href="#contato">Contato</a>
+      </nav>
+      <div class="header-actions">
+        <a href="login.html" class="header-action" aria-label="Entrar ou criar conta"><span class="person-icon" aria-hidden="true"></span><span></span></a>
+        <a href="carrinho.html" class="header-action" aria-label="Abrir carrinho"><span class="bag-icon" aria-hidden="true"></span><span></span><span ></span></a>
+      </div>
+    </div>
+  </div>
+</header>
+  <main>
+    <section class="hero" aria-labelledby="hero-title"><div class="hero-content"><p class="eyebrow">Moda que acolhe novas histórias</p><h1 id="hero-title">A beleza de recomeçar.</h1><p class="hero-text">Peças pensadas para valorizar a mulher, sua força e sua liberdade de ser.  </p><a href="#colecao" class="primary-button">Conheça a coleção</a></div></section>
+    <section id="colecao" class="collection-section">
+      <div class="collection-header">
+        <h2>Coleção Douce Marée</h2>
+      </div>
+
+      <div class="collection-group">
+        <h3 class="collection-title">Biquínis</h3>
+        <div class="product-grid product-grid--two">
+        <article class="product-card">
+          <a class="product-media" href="produto.html?produto=Biqu%C3%ADni%20Ameli%C3%AA" aria-label="Ver produto: Biquíni Ameliê">
+            <img src="assets/peca1.jpeg" alt="Biquíni preto com babado e acabamento dourado">
+          </a>
+          <div class="product-info">
+            <h4 class="product-name"><a href="produto.html?produto=Biqu%C3%ADni%20Ameli%C3%AA">Biquíni Ameliê</a></h4>
+            <p class="product-price" style="font-size:.9rem;color:#6e503d;margin:6px 0 12px">R$ 299,90</p>
+            <a class="product-button" href="#" data-produto="Biquíni Ameliê">Adicionar ao carrinho</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <a class="product-media" href="produto.html?produto=Biqu%C3%ADni%20Flor%C3%A9e" aria-label="Ver produto: Biquíni Florée">
+            <img src="assets/peca2.jpeg" alt="Biquíni Florée">
+          </a>
+          <div class="product-info">
+            <h4 class="product-name"><a href="produto.html?produto=Biqu%C3%ADni%20Flor%C3%A9e">Biquíni Florée</a></h4>
+            <p class="product-price" style="font-size:.9rem;color:#6e503d;margin:6px 0 12px">R$ 289,90</p>
+            <a class="product-button" href="#" data-produto="Biquíni Florée">Adicionar ao carrinho</a>
+          </div>
+        </article>
+        </div>
+      </div>
+
+      <div class="collection-group">
+        <h3 class="collection-title">Maiôs</h3>
+        <div class="product-grid product-grid--two">
+        <article class="product-card">
+          <a class="product-media" href="produto.html?produto=Mai%C3%B4%20La%20Muse" aria-label="Ver produto: Maiô La Muse">
+            <img src="assets/maio1.jpeg" alt="Maiô La Muse">
+          </a>
+          <div class="product-info">
+            <h4 class="product-name"><a href="produto.html?produto=Mai%C3%B4%20La%20Muse">Maiô La Muse</a></h4>
+            <p class="product-price" style="font-size:.9rem;color:#6e503d;margin:6px 0 12px">R$ 319,90</p>
+            <a class="product-button" href="#" data-produto="Maiô La Muse">Adicionar ao carrinho</a>
+          </div>
+        </article>
+        <article class="product-card">
+          <a class="product-media" href="produto.html?produto=Mai%C3%B4%20%C3%89lan" aria-label="Ver produto: Maiô Élan">
+            <img src="assets/maio2.jpeg" alt="Maiô Élan">
+          </a>
+          <div class="product-info">
+            <h4 class="product-name"><a href="produto.html?produto=Mai%C3%B4%20%C3%89lan">Maiô Élan</a></h4>
+            <p class="product-price" style="font-size:.9rem;color:#6e503d;margin:6px 0 12px">R$ 279,90</p>
+            <a class="product-button" href="#" data-produto="Maiô Élan">Adicionar ao carrinho</a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </section>
+    <section id="sobrenos" class="about-section">
+      <div class="about-grid">
+        <div class="about-text">
+          <p class="eyebrow">Nouvèlle Femme</p>
+          <span class="about-rule" aria-hidden="true"></span>
+          <h2 class="about-title">Elegância, conforto e recomeço.</h2>
+          <p>Somos uma marca de moda aquática inclusiva, pensada especialmente para mulheres mastectomizadas. Criamos peças que unem conforto, segurança, funcionalidade, qualidade e elegância, para que você se sinta livre para se movimentar e confiante na água.</p>
+          <p>Nosso compromisso é que necessidades específicas não limitem o acesso à moda. Por isso, cada peça tem design, beleza e identidade, e não apenas adaptação. Ouvimos nossas clientes para desenvolver produtos que façam sentido para a sua rotina.</p>
+          <a href="#colecao" class="primary-button">Conheça a coleção</a>
+        </div>
+        <figure class="about-photo">
+          <img src="assets/SobreNos.jpeg" alt="Sobre a Nouvèlle Femme">
+        </figure>
+      </div>
+      </div>
+    </section>
+  </main>
+   <footer id="contato" class="site-footer">
+    <div class="contact-links">
+      <a class="contact-link" href="https://wa.me/5521XXXXXXXXX" target="_blank" rel="noopener">
+        <svg role="img" aria-label="WhatsApp" viewBox="0 0 24 24" width="22" height="22" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        <span>WHATSAPP</span>
+      </a>
+      <a class="contact-link" href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram da Nouvèlle Femme">
+        <svg role="img" aria-label="Instagram" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" xmlns="http://www.w3.org/2000/svg"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        <span>INSTAGRAM</span>
+      </a>
+    </div>
+    <p>© 2026 Nouvèlle Femme. Todos os direitos reservados.</p>
+  </footer>
+  <script src="js/script.js"></script>
+  <!-- Escolha de tamanho (modal) -->
+  <div class="nf-modal" id="nf-modal" hidden>
+    <div class="nf-modal-caixa" role="dialog" aria-modal="true" aria-labelledby="nf-modal-nome">
+      <button class="nf-fechar" id="nf-fechar" aria-label="Fechar">&times;</button>
+      <p class="nf-nome" id="nf-modal-nome"></p>
+      <span class="nf-rotulo">Cor: <span id="nf-cor-nome"></span></span>
+      <div class="nf-cores" id="nf-cores"></div>
+      <span class="nf-rotulo">Tam</span>
+      <div class="nf-tamanhos" id="nf-tamanhos"></div>
+      <p class="nf-aviso" id="nf-aviso">Escolha um tamanho para prosseguir com a compra</p>
+      <p class="nf-preco" id="nf-preco"></p>
+      <a class="nf-detalhes" id="nf-detalhes" href="produto.html">Ver detalhes do produto</a>
+      <button class="nf-confirmar" id="nf-confirmar">Adicionar ao carrinho</button>
+    </div>
+  </div>
+
+  <style>
+    .nf-modal{position:fixed;inset:0;background:rgba(51,41,32,.55);display:flex;align-items:center;justify-content:center;z-index:1000;padding:16px}
+    .nf-modal[hidden]{display:none}
+    .nf-modal-caixa{position:relative;background:#fffdf9;width:100%;max-width:520px;padding:40px 36px 36px;font-family:Montserrat,sans-serif;color:#332920}
+    .nf-fechar{position:absolute;top:10px;right:14px;background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:#332920}
+    .nf-nome{font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 28px}
+    .nf-rotulo{font-size:12px;letter-spacing:.08em;text-transform:uppercase;display:block;margin-bottom:12px}
+    .nf-cores{display:flex;gap:10px;margin-bottom:24px;flex-wrap:wrap}
+    .nf-cores button{width:56px;height:70px;padding:0;border:1px solid #d9cbbd;background:#fffdf9;cursor:pointer;overflow:hidden}
+    .nf-cores button.ativo{outline:2px solid #332920;outline-offset:2px}
+    .nf-cores img{width:100%;height:100%;object-fit:cover;display:block}
+    .nf-tamanhos{display:flex;gap:10px;margin-bottom:16px}
+    .nf-tamanhos button{min-width:64px;height:44px;padding:0 12px;border:1px solid #332920;background:#fffdf9;color:#332920;font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.06em;cursor:pointer}
+    .nf-tamanhos button.ativo{background:#332920;color:#fffdf9}
+    .nf-aviso{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:#8a3b2b;min-height:16px;margin:0 0 20px}
+    .nf-preco{font-family:Montserrat,sans-serif;font-size:26px;font-weight:500;margin:0 0 24px}
+    .nf-detalhes{display:block;text-align:center;margin:-8px 0 20px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6e503d;text-decoration:underline}.nf-confirmar{width:100%;padding:18px;background:#332920;color:#fffdf9;border:0;font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+    .nf-confirmar:hover{background:#6e503d}
+    @media (max-width:520px){.nf-modal-caixa{padding:36px 22px 28px}.nf-tamanhos button{min-width:56px}}
+  </style>
+  <script>
+    (function () {
+      var CART_KEY = 'nf_carrinho';
+      var CORES = {
+      "Biquíni Ameliê": [
+            {
+                  "nome": "Preto",
+                  "foto": "assets/peca1.jpeg"
+            },
+            {
+                  "nome": "Vinho",
+                  "foto": "assets/amelie_vermelho.jpeg"
+            },
+            {
+                  "nome": "Azul marinho",
+                  "foto": "assets/amelie_azul.jpeg"
+            },
+            {
+                  "nome": "Verde",
+                  "foto": "assets/amelie_verde.jpeg"
+            }
+      ],
+      "Biquíni Florée": [
+            {
+                  "nome": "Azul marinho",
+                  "foto": "assets/peca2.jpeg"
+            },
+            {
+                  "nome": "Branco",
+                  "foto": "assets/floree_branco.jpeg"
+            },
+            {
+                  "nome": "Verde",
+                  "foto": "assets/floree_verde.jpeg"
+            },
+            {
+                  "nome": "Vinho",
+                  "foto": "assets/floree_vermelho.jpeg"
+            }
+      ],
+      "Maiô La Muse": [
+            {
+                  "nome": "Estampa marmorizada",
+                  "foto": "assets/maio1.jpeg"
+            },
+            {
+                  "nome": "Verde",
+                  "foto": "assets/lamuse_verde.jpeg"
+            },
+            {
+                  "nome": "Azul marinho",
+                  "foto": "assets/lamuse_azul.jpeg"
+            },
+            {
+                  "nome": "Vinho",
+                  "foto": "assets/lamuse_vermelho.jpeg"
+            }
+      ],
+      "Maiô Élan": [
+            {
+                  "nome": "Bege",
+                  "foto": "assets/maio2.jpeg"
+            },
+            {
+                  "nome": "Azul marinho",
+                  "foto": "assets/elan_azul.jpeg"
+            },
+            {
+                  "nome": "Vinho",
+                  "foto": "assets/elan_vermelho.jpeg"
+            },
+            {
+                  "nome": "Amarelo",
+                  "foto": "assets/elan_amarelo.jpeg"
+            }
+      ]
+};
+      var boxCores = document.getElementById('nf-cores');
+      var corEl = document.getElementById('nf-cor-nome');
+      var cor = null;
+      var TAMANHOS = ['P', 'M', 'G', 'GG'];
+      var modal = document.getElementById('nf-modal');
+      var nomeEl = document.getElementById('nf-modal-nome');
+      var boxTam = document.getElementById('nf-tamanhos');
+      var aviso = document.getElementById('nf-aviso');
+      var precoEl = document.getElementById('nf-preco');
+      var atual = null;   // { nome, preco }
+      var tamanho = null;
+
+      function fechar() { modal.hidden = true; }
+
+      function abrir(nome, precoTexto) {
+        atual = { nome: nome, preco: precoTexto };
+        tamanho = null;
+        var lista = CORES[nome] || [];
+        cor = lista[0] || null;
+        boxCores.innerHTML = '';
+        lista.forEach(function (c) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.setAttribute('aria-label', c.nome);
+          b.title = c.nome;
+          var img = document.createElement('img');
+          img.src = c.foto; img.alt = c.nome;
+          b.appendChild(img);
+          b.addEventListener('click', function () {
+            cor = c;
+            corEl.textContent = c.nome;
+            boxCores.querySelectorAll('button').forEach(function (x) { x.classList.toggle('ativo', x === b); });
+          });
+          boxCores.appendChild(b);
+        });
+        if (cor) {
+          corEl.textContent = cor.nome;
+          boxCores.firstChild.classList.add('ativo');
+        }
+        nomeEl.textContent = nome;
+        document.getElementById('nf-detalhes').href = 'produto.html?produto=' + encodeURIComponent(nome);
+        precoEl.textContent = precoTexto;
+        aviso.textContent = 'Escolha um tamanho para prosseguir com a compra';
+        boxTam.innerHTML = '';
+        TAMANHOS.forEach(function (t) {
+          var b = document.createElement('button');
+          b.type = 'button';
+          b.textContent = t;
+          b.addEventListener('click', function () {
+            tamanho = t;
+            boxTam.querySelectorAll('button').forEach(function (x) { x.classList.toggle('ativo', x === b); });
+            aviso.textContent = '';
+          });
+          boxTam.appendChild(b);
+        });
+        modal.hidden = false;
+      }
+
+      function lerCarrinho() {
+        try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; }
+        catch (e) { return []; }
+      }
+
+      document.getElementById('nf-confirmar').addEventListener('click', function () {
+        if (!tamanho) { aviso.textContent = 'Escolha um tamanho para prosseguir com a compra'; return; }
+        var itens = lerCarrinho();
+        var corNome = cor ? cor.nome : '';
+        var corFoto = cor ? cor.foto : '';
+        var existente = itens.find(function (i) { return i.nome === atual.nome && i.cor === corNome && i.tamanho === tamanho; });
+        if (existente) { existente.qtd = (existente.qtd || 1) + 1; }
+        else { itens.push({ nome: atual.nome, cor: corNome, foto: corFoto, qtd: 1, tamanho: tamanho }); }
+        localStorage.setItem(CART_KEY, JSON.stringify(itens));
+        window.location.href = 'carrinho.html';
+      });
+
+      document.getElementById('nf-fechar').addEventListener('click', fechar);
+      modal.addEventListener('click', function (e) { if (e.target === modal) fechar(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape') fechar(); });
+
+      document.querySelectorAll('.product-button[data-produto]').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+          e.preventDefault();
+          var precoEl = btn.parentElement.querySelector('.product-price');
+          abrir(btn.dataset.produto, precoEl ? precoEl.textContent.trim() : '');
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Produto | Nouvèlle Femme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root{--creme:#f6f0e9;--areia:#e8d9ca;--marrom:#6e503d;--escuro:#332920;--dourado:#ad8050;--branco:#fffdf9;--muted:#856f5d;}
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--branco);color:var(--escuro);font-family:Montserrat,sans-serif;font-size:14px}
+    a{color:inherit}
+    header{display:flex;justify-content:space-between;align-items:center;padding:14px 40px;border-bottom:1px solid var(--areia);background:var(--branco)}
+    header img{height:65px;display:block}
+    .topo-links{display:flex;align-items:center;gap:24px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+    .sacola{position:relative;text-decoration:none;color:var(--escuro);font-weight:600}
+    .bag{position:relative;display:inline-block;width:22px;height:24px;color:var(--marrom)}.bag::before{content:'';position:absolute;left:2px;top:7px;width:17px;height:16px;border:1.6px solid currentColor;border-radius:2px}.bag::after{content:'';position:absolute;left:7px;top:0;width:7px;height:9px;border:1.6px solid currentColor;border-bottom:0;border-radius:7px 7px 0 0}#cart-count{position:absolute;top:-6px;right:-8px;background:var(--marrom);color:var(--branco);border-radius:50%;width:18px;height:18px;font-size:.6rem;display:flex;align-items:center;justify-content:center;font-weight:600}
+    main{max-width:1200px;margin:0 auto;padding:28px 40px 60px}
+    .breadcrumb{font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:28px}
+    .breadcrumb a{text-decoration:none}
+    .produto{display:grid;grid-template-columns:86px minmax(0,1fr) minmax(0,1fr);gap:36px;align-items:start}
+    .miniaturas{display:flex;flex-direction:column;gap:10px}
+    .miniaturas button{width:86px;height:118px;padding:0;border:1px solid transparent;background:var(--areia);cursor:pointer}
+    .miniaturas button.ativa{border-color:var(--escuro)}
+    .miniaturas img{width:100%;height:100%;object-fit:cover;display:block}
+    .foto img{width:100%;aspect-ratio:2/3;object-fit:cover;display:block;background:var(--areia)}
+    .info h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:34px;letter-spacing:.03em;text-transform:uppercase;margin:0 0 14px;line-height:1.1}
+    .descricao{line-height:1.7;margin:0 0 18px;color:var(--escuro)}
+    .composicao{font-size:12px;letter-spacing:.04em;color:var(--marrom);margin:0 0 28px;line-height:1.6}
+    .rotulo{font-size:12px;letter-spacing:.1em;text-transform:uppercase;font-weight:600;margin-bottom:12px;display:block}
+    .tamanhos{display:flex;gap:10px;margin-bottom:8px}
+    .tamanhos button{width:54px;height:46px;border:1px solid var(--escuro);background:var(--branco);color:var(--escuro);font-family:Montserrat,sans-serif;font-size:13px;cursor:pointer}
+    .tamanhos button.ativo{background:var(--escuro);color:var(--branco)}
+    .preco{font-family:Montserrat,sans-serif;font-size:26px;font-weight:500;margin:26px 0 24px}
+    .btn-add{width:100%;background:var(--escuro);color:var(--branco);border:0;padding:18px;font-family:Montserrat,sans-serif;font-size:13px;letter-spacing:.12em;text-transform:uppercase;cursor:pointer}
+    .btn-add:hover{background:var(--marrom)}
+    .aviso{min-height:18px;font-size:13px;color:#8a3b2b;margin:10px 0 0}
+    .frete{margin-top:34px;padding-top:22px;border-top:1px solid var(--areia)}
+    .frete-linha{display:flex;gap:10px}
+    .frete-linha input{flex:1;padding:12px;border:1px solid var(--areia);font-family:Montserrat,sans-serif;font-size:13px;min-width:0}
+    .frete-linha button{padding:12px 20px;background:var(--marrom);color:var(--branco);border:0;font-family:Montserrat,sans-serif;font-size:12px;letter-spacing:.08em;text-transform:uppercase;cursor:pointer}
+    .frete-resultado{font-size:13px;color:var(--muted);margin-top:10px;min-height:18px}
+    .nome-cor{font-weight:400;text-transform:none;letter-spacing:.02em;margin-left:6px}
+    .cores{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px}
+    .cores button{width:56px;height:70px;padding:0;border:1px solid var(--areia);background:var(--areia);cursor:pointer;outline:1px solid transparent;outline-offset:2px}
+    .cores button.ativa{border-color:var(--escuro);outline-color:var(--escuro)}
+    .cores img{width:100%;height:100%;object-fit:cover;display:block}
+    .nao-encontrado{text-align:center;padding:80px 0}
+    .nao-encontrado a{color:var(--marrom)}
+    @media (max-width:800px){
+      header{padding:12px 20px}
+      main{padding:20px 20px 50px}
+      .produto{grid-template-columns:1fr;gap:22px}
+      .miniaturas{flex-direction:row;order:2}
+      .miniaturas button{width:64px;height:90px}
+      .foto{order:1}
+      .info h1{font-size:28px}
+    }
+  </style>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header>
+    <a href="index.html"><img src="assets/LOGO.png" alt="Nouvèlle Femme"></a>
+    <nav class="topo-links">
+      <a href="index.html#colecao">Voltar à loja</a>
+      <a class="sacola" href="carrinho.html" aria-label="Carrinho"><span class="bag"><span id="cart-count">0</span></span></a>
+    </nav>
+  </header>
+
+  <main>
+    <div id="conteudo"></div>
+  </main>
+
+  <script>
+    const CART_KEY = 'nf_carrinho';
+    const TAMANHOS = ['P', 'M', 'G', 'GG'];
+    const COMPOSICAO_GERAL = 'Materiais: tecidos com elasticidade, resistência ao cloro e proteção UV, com forro para mais conforto.';
+
+    // Dados das peças. Cada cor tem: foto (frente, usada na bolinha e na foto principal) e fotos (galeria: frente e costas).
+    // O preço é o mesmo para todas as cores. Para incluir uma cor, acrescente um item em "cores".
+    const PRODUTOS = {
+      'Biquíni Ameliê': {
+        tipo: 'Biquínis', preco: 299.90,
+        descricao: 'Biquíni de duas peças com bordados delicados. Modelagem pensada para sustentação e conforto.',
+        cores: [
+          { nome: 'Preto', foto: 'assets/peca1.jpeg', fotos: ['assets/peca1.jpeg', 'assets/amelie_costas.jpeg'] },
+          { nome: 'Vinho', foto: 'assets/amelie_vermelho.jpeg', fotos: ['assets/amelie_vermelho.jpeg', 'assets/amelie_vermelho_costas.jpeg'] },
+          { nome: 'Azul marinho', foto: 'assets/amelie_azul.jpeg', fotos: ['assets/amelie_azul.jpeg', 'assets/amelie_azul_costas.jpeg'] },
+          { nome: 'Verde', foto: 'assets/amelie_verde.jpeg', fotos: ['assets/amelie_verde.jpeg', 'assets/amelie_verde_costas.jpeg'] }
+        ]
+      },
+      'Biquíni Florée': {
+        tipo: 'Biquínis', preco: 289.90,
+        descricao: 'Biquíni de duas peças com babados e cordões. Modelagem pensada para sustentação e conforto.',
+        cores: [
+          { nome: 'Azul marinho', foto: 'assets/peca2.jpeg', fotos: ['assets/peca2.jpeg', 'assets/floree_costas.jpeg'] },
+          { nome: 'Branco', foto: 'assets/floree_branco.jpeg', fotos: ['assets/floree_branco.jpeg', 'assets/floree_branco_costas.jpeg'] },
+          { nome: 'Verde', foto: 'assets/floree_verde.jpeg', fotos: ['assets/floree_verde.jpeg', 'assets/floree_verde_costas.jpeg'] },
+          { nome: 'Vinho', foto: 'assets/floree_vermelho.jpeg', fotos: ['assets/floree_vermelho.jpeg', 'assets/floree_vermelho_costas.jpeg'] }
+        ]
+      },
+      'Maiô La Muse': {
+        tipo: 'Maiôs', preco: 319.90,
+        descricao: 'Maiô estruturado com acabamento em branco. Modelagem pensada para sustentação e conforto.',
+        cores: [
+          { nome: 'Estampa marmorizada', foto: 'assets/maio1.jpeg', fotos: ['assets/maio1.jpeg', 'assets/lamuse_costas.jpeg'] },
+          { nome: 'Verde', foto: 'assets/lamuse_verde.jpeg', fotos: ['assets/lamuse_verde.jpeg', 'assets/lamuse_verde_costas.jpeg'] },
+          { nome: 'Azul marinho', foto: 'assets/lamuse_azul.jpeg', fotos: ['assets/lamuse_azul.jpeg', 'assets/lamuse_azul_costas.jpeg'] },
+          { nome: 'Vinho', foto: 'assets/lamuse_vermelho.jpeg', fotos: ['assets/lamuse_vermelho.jpeg', 'assets/lamuse_vermelho_costas.jpeg'] }
+        ]
+      },
+      'Maiô Élan': {
+        tipo: 'Maiôs', preco: 279.90,
+        descricao: 'Maiô de um ombro com alça trançada. Modelagem pensada para sustentação e conforto.',
+        cores: [
+          { nome: 'Bege', foto: 'assets/maio2.jpeg', fotos: ['assets/maio2.jpeg', 'assets/elan_costas.jpeg'] },
+          { nome: 'Azul marinho', foto: 'assets/elan_azul.jpeg', fotos: ['assets/elan_azul.jpeg', 'assets/elan_azul_costas.jpeg'] },
+          { nome: 'Vinho', foto: 'assets/elan_vermelho.jpeg', fotos: ['assets/elan_vermelho.jpeg', 'assets/elan_vermelho_costas.jpeg'] },
+          { nome: 'Amarelo', foto: 'assets/elan_amarelo.jpeg', fotos: ['assets/elan_amarelo.jpeg', 'assets/elan_amarelo_costas.jpeg'] }
+        ]
+      }
+    };
+
+    const formatarPreco = v => 'R$ ' + v.toFixed(2).replace('.', ',');
+
+    function lerCarrinho() {
+      try { return JSON.parse(localStorage.getItem(CART_KEY)) || []; }
+      catch (e) { return []; }
+    }
+    function salvarCarrinho(itens) {
+      localStorage.setItem(CART_KEY, JSON.stringify(itens));
+    }
+    function atualizarContador() {
+      const total = lerCarrinho().reduce((soma, i) => soma + (i.qtd || 0), 0);
+      document.getElementById('cart-count').textContent = total;
+    }
+
+    function mostrarNaoEncontrado() {
+      document.getElementById('conteudo').innerHTML =
+        '<div class="nao-encontrado"><p>Produto não encontrado.</p><p><a href="index.html#colecao">Voltar à coleção</a></p></div>';
+    }
+
+    function montarPagina(nome, p) {
+      document.title = nome + ' | Nouvèlle Femme';
+      const conteudo = document.getElementById('conteudo');
+      let corAtual = p.cores[0];
+      conteudo.innerHTML = `
+        <div class="breadcrumb">
+          <a href="index.html">Página inicial</a> &gt; <a href="index.html#colecao">Produtos</a> &gt; ${p.tipo} &gt; ${nome}
+        </div>
+        <section class="produto">
+          <div class="miniaturas" id="miniaturas"></div>
+          <div class="foto">
+            <img id="foto-principal" src="${corAtual.foto}" alt="${nome}">
+          </div>
+          <div class="info">
+            <h1>${nome}</h1>
+            <p class="descricao">${p.descricao}</p>
+            <p class="composicao">${COMPOSICAO_GERAL}</p>
+
+            <span class="rotulo">Cor: <span class="nome-cor" id="nome-cor"></span></span>
+            <div class="cores" id="cores"></div>
+
+            <span class="rotulo">Tamanho</span>
+            <div class="tamanhos" id="tamanhos"></div>
+
+            <div class="preco">${formatarPreco(p.preco)}</div>
+
+            <button class="btn-add" id="btn-add">Adicionar ao carrinho</button>
+            <p class="aviso" id="aviso"></p>
+
+            <div class="frete">
+              <span class="rotulo">Frete e prazo</span>
+              <div class="frete-linha">
+                <input type="text" id="cep" inputmode="numeric" maxlength="9" placeholder="Insira seu CEP">
+                <button id="btn-cep">Calcular</button>
+              </div>
+              <div class="frete-resultado" id="frete-resultado"></div>
+            </div>
+          </div>
+        </section>`;
+
+      const fotoPrincipal = document.getElementById('foto-principal');
+      const boxCores = document.getElementById('cores');
+      const aviso = document.getElementById('aviso');
+
+      // Bolinhas de cor (uma por item de p.cores)
+      p.cores.forEach(cor => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.dataset.cor = cor.nome;
+        b.title = cor.nome;
+        b.setAttribute('aria-label', 'Cor ' + cor.nome);
+        b.innerHTML = `<img src="${cor.foto}" alt="${nome} ${cor.nome}">`;
+        b.addEventListener('click', () => mostrarCor(cor));
+        boxCores.appendChild(b);
+      });
+
+      // Troca cor: atualiza nome, foto principal, galeria (frente e costas) e bolinha ativa
+      function mostrarCor(cor) {
+        corAtual = cor;
+        document.getElementById('nome-cor').textContent = cor.nome;
+        fotoPrincipal.src = cor.foto;
+        fotoPrincipal.alt = nome + ' ' + cor.nome;
+        const mini = document.getElementById('miniaturas');
+        mini.innerHTML = cor.fotos.map((f, i) =>
+          `<button type="button" class="${i === 0 ? 'ativa' : ''}" aria-label="Foto ${i + 1}"><img src="${f}" alt="${nome} ${cor.nome} foto ${i + 1}"></button>`
+        ).join('');
+        mini.querySelectorAll('button').forEach((btn, i) => {
+          btn.addEventListener('click', () => {
+            fotoPrincipal.src = cor.fotos[i];
+            mini.querySelectorAll('button').forEach(b => b.classList.toggle('ativa', b === btn));
+          });
+        });
+        boxCores.querySelectorAll('button').forEach(b => b.classList.toggle('ativa', b.dataset.cor === cor.nome));
+      }
+      mostrarCor(corAtual);
+
+      let tamanhoEscolhido = null;
+      const boxTamanhos = document.getElementById('tamanhos');
+      TAMANHOS.forEach(t => {
+        const b = document.createElement('button');
+        b.textContent = t;
+        b.addEventListener('click', () => {
+          tamanhoEscolhido = t;
+          boxTamanhos.querySelectorAll('button').forEach(x => x.classList.toggle('ativo', x === b));
+          aviso.textContent = '';
+        });
+        boxTamanhos.appendChild(b);
+      });
+
+      document.getElementById('btn-add').addEventListener('click', () => {
+        if (!tamanhoEscolhido) {
+          aviso.textContent = 'Escolha um tamanho antes de adicionar.';
+          return;
+        }
+        const itens = lerCarrinho();
+        const existente = itens.find(i => i.nome === nome && i.cor === corAtual.nome && i.tamanho === tamanhoEscolhido);
+        if (existente) existente.qtd = (existente.qtd || 1) + 1;
+        else itens.push({ nome: nome, cor: corAtual.nome, foto: corAtual.foto, qtd: 1, tamanho: tamanhoEscolhido });
+        salvarCarrinho(itens);
+        window.location.href = 'carrinho.html';
+      });
+
+      // Simulação apenas: não calcula frete de verdade
+      document.getElementById('btn-cep').addEventListener('click', () => {
+        const cep = document.getElementById('cep').value.replace(/\D/g, '');
+        document.getElementById('frete-resultado').textContent = cep.length === 8
+          ? 'Simulação: o cálculo real de frete ainda não está disponível.'
+          : 'Digite um CEP válido com 8 números.';
+      });
+    }
+
+    const nome = new URLSearchParams(window.location.search).get('produto');
+    if (nome && PRODUTOS[nome]) montarPagina(nome, PRODUTOS[nome]);
+    else mostrarNaoEncontrado();
+    atualizarContador();
+  </script>
+</body>
+</html>
